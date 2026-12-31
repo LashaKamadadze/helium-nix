@@ -1,0 +1,9 @@
+{
+  "version": "0.23.3.1",
+  "hashes": {
+    "arm64_linux.tar.xz": "sha256:46788d5e677efd2a4179b58635bdefef7a35cd6d11f497768a65e1b435faf869",
+    "arm64_linux.tar.xz.asc": "sha256:5a1e9e74756a47f346f6f3e33fb048a18bcff425228dfd0d37b9345fb67af034",
+    "x86_64_linux.tar.xz": "sha256:e6643a15192e4f545a5d456e1f0e1e3ff770f835864a83186e44cd526bed4263",
+    "x86_64_linux.tar.xz.asc": "sha256:b1d438af05f3631488ad338dd57b2fe06e5897cea093c0a640a01f7ee78048a5"
+  }
+}
